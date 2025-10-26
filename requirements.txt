@@ -1,0 +1,59 @@
+# 低成本美國股票交易追蹤器 - Python 依賴套件
+# Insider & Congressional Trade Tracker - Requirements
+
+# ===== 核心套件 =====
+# HTTP 請求
+requests>=2.31.0
+
+# 資料處理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# HTML/XML 解析
+lxml>=4.9.0
+beautifulsoup4>=4.12.0
+
+# PDF 解析（用於處理某些 Form 4 文件）
+pdfplumber>=0.9.0
+PyPDF2>=3.0.0
+
+# ===== 排程系統 =====
+# APScheduler 用於定時任務
+APScheduler>=3.10.0
+pytz>=2023.3
+
+# ===== 資料儲存 =====
+# CSV 處理已包含在 pandas 中
+# 如需 Excel 支援，可取消下方註解
+# openpyxl>=3.1.0
+# xlsxwriter>=3.1.0
+
+# ===== 工具套件 =====
+# 日期時間處理
+python-dateutil>=2.8.0
+
+# 進度條（可選）
+tqdm>=4.65.0
+
+# ===== 開發與測試套件（可選） =====
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+# black>=23.7.0
+# flake8>=6.1.0
+
+# ===== 網頁爬取進階工具（可選，視需求啟用） =====
+# Selenium（需要時取消註解）
+# selenium>=4.11.0
+# webdriver-manager>=4.0.0
+
+# 反爬蟲處理（需要時取消註解）
+# requests-html>=0.10.0
+# cloudscraper>=1.2.71
+
+# ===== 環境管理（推薦） =====
+# python-dotenv>=1.0.0  # 用於環境變數管理
+
+# ===== 系統要求 =====
+# Python 版本: 3.8+
+# 作業系統: Windows, macOS, Linux
+

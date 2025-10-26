@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虛擬環境
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 日誌檔案
+logs/
+*.log
+
+# 資料檔案（資料量可能很大，不提交至版本控制）
+data_archive/
+
+# 測試
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 環境變數
+.env
+.env.local
+
+# 臨時檔案
+*.tmp
+*.bak
+*.cache
+
+# 測試檔案
+test_*.py
+*_test.py
+
